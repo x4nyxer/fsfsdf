@@ -1,0 +1,19 @@
+generator:
+  type: "default"
+  params:
+    constants:
+      n: 100
+      t: 1
+      v: 300
+      alpha: 0
+      at: 4 * 9.81
+      epsilon: 250
+    random_variables:
+      test:
+        distribution: "uniform"
+        min: 0
+        max: 1
+      test1:
+        distribution: "normal"
+        loc: 0
+        scale: 1
